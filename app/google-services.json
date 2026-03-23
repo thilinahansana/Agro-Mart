@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "803833025084",
+    "project_id": "agromart-389df",
+    "storage_bucket": "agromart-389df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:803833025084:android:3a529f5606e1a9d781e939",
+        "android_client_info": {
+          "package_name": "com.agromart.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_dymn_zvcwTxvocLv1Svf2f_1i1gQn2w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
